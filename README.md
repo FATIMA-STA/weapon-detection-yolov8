@@ -1,5 +1,3 @@
-# weapon-detection-yolov8
-Weapon detection using YOLOv8 custom training
 # Weapon Detection System using YOLOv8
 
 Custom trained weapon detection model on 9633 images.
@@ -23,11 +21,3 @@ Custom trained weapon detection model on 9633 images.
 - YOLOv8
 - Roboflow Dataset
 - Google Colab (T4 GPU)
-
-## How to Run
-Step 1 - Install: pip install ultralytics roboflow
-Step 2 - Open notebook: Untitled3.ipynb
-Step 3 - Run all cells
-
-## Developer
-[fatima]
